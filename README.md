@@ -12,6 +12,7 @@ A 24bit colorscheme based on the star [Rigel](https://en.wikipedia.org/wiki/Rige
 - [Terminal](#terminal)
 - [VS Code](#vs-code)
 - [Slack](#slack)
+- [ZSH](#zsh)
 
 ## Troubleshooting
 
@@ -129,6 +130,19 @@ Thanks to [mrmartineau](https://github.com/mrmartineau), the Rigel theme is port
 ```
 #002635,#00384D,#F08E48,#E6E6DC,#00384D,#B7CFF9,#00FFFF,#FF5A67
 ```
+
+### ZSH
+
+A standalone ZSH prompt theme functionally inspired by Powerlevel10k, colored entirely from the Rigel palette. Renders the working directory, git branch with clean/dirty indicator (computed asynchronously so slow repos never block the prompt), exit status, and a Rigel-colored input character. Requires ZSH 5.8 or newer.
+
+Install:
+
+```sh
+curl -o ~/.rigel.zsh-theme https://raw.githubusercontent.com/Rigellute/rigel/master/rigel.zsh-theme
+echo 'source ~/.rigel.zsh-theme' >> ~/.zshrc
+```
+
+Open a new shell to see the theme. Behavior is controlled via environment variables (`RIGEL_LAYOUT_MODE`, `RIGEL_GLYPH_MODE`, `RIGEL_COLOR_MODE`, `RIGEL_TRANSIENT_PROMPT`, plus per-segment `RIGEL_SEGMENT_*` toggles); see the comments at the top of `rigel.zsh-theme` for the full list.
 
 # Troubleshooting
 
